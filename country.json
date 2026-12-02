@@ -1,0 +1,1976 @@
+{
+  "name": "Afghanistan",
+  "slug": "afghanistan",
+  "iso2": "AF",
+  "accent": "#CE1126",
+  "capital": "Kabul",
+  "officialName": "Islamic Emirate of Afghanistan",
+  "tagline": "Kabul desks of the Islamic Emirate, from the e-Tazkira window to the Hajj ballot",
+  "population": "~42 million (2025 UN estimate)",
+  "departmentsOnline": 26,
+  "languages": [
+    "Pashto",
+    "Dari"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "e-Tazkira and Finance customs use the names on the emirate's own desks",
+    "Health and Education are the ministries that exist now, including the polio rounds and Kankor",
+    "Routing follows the 34 provinces and their real districts, from Panjwai to Fayzabad"
+  ],
+  "priorityServices": [
+    "ministry-of-public-health",
+    "ministry-of-education",
+    "ministry-of-higher-education",
+    "ministry-of-interior-affairs",
+    "ministry-of-finance",
+    "ministry-of-foreign-affairs"
+  ],
+  "nationalFocus": "Caretaker emirate services in Kabul: e-Tazkira, Kankor, public hospitals, Hajj, and provincial woleswali files.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Kabul",
+        "districts": [
+          {
+            "name": "Bagrami",
+            "areas": [
+              "Deh Yahya",
+              "Gulab Khana"
+            ]
+          },
+          {
+            "name": "Paghman",
+            "areas": [
+              "Arghandi",
+              "Qala-e-Malik"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kandahar",
+        "districts": [
+          {
+            "name": "Dand",
+            "areas": [
+              "Nakodak",
+              "Mahalajat"
+            ]
+          },
+          {
+            "name": "Panjwai",
+            "areas": [
+              "Zalakhan",
+              "Do Ab"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herat",
+        "districts": [
+          {
+            "name": "Injil",
+            "areas": [
+              "Guzara Road",
+              "Jebrael"
+            ]
+          },
+          {
+            "name": "Guzara",
+            "areas": [
+              "Ziaratjah",
+              "Qala-e-Naw"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Balkh",
+        "districts": [
+          {
+            "name": "Nahri Shahi",
+            "areas": [
+              "Balkh city",
+              "Daulatabad"
+            ]
+          },
+          {
+            "name": "Dihdadi",
+            "areas": [
+              "Dihdadi bazar",
+              "Sholgara gate"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nangarhar",
+        "districts": [
+          {
+            "name": "Behsood",
+            "areas": [
+              "Samar Khel",
+              "Farm-e-Hada"
+            ]
+          },
+          {
+            "name": "Surkh Rod",
+            "areas": [
+              "Sultanpur",
+              "Bar Samar Khel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Helmand",
+        "districts": [
+          {
+            "name": "Lashkargah",
+            "areas": [
+              "Mukhtar",
+              "Karta-e-Lagan"
+            ]
+          },
+          {
+            "name": "Nad Ali",
+            "areas": [
+              "Marjah",
+              "Zarghun Kalay"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kunduz",
+        "districts": [
+          {
+            "name": "Imam Sahib",
+            "areas": [
+              "Sher Khan Bandar",
+              "Qala-e-Zal road"
+            ]
+          },
+          {
+            "name": "Khan Abad",
+            "areas": [
+              "Ali Khel",
+              "Aqtash"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bamyan",
+        "districts": [
+          {
+            "name": "Bamyan",
+            "areas": [
+              "Sayedabad",
+              "Tulwara"
+            ]
+          },
+          {
+            "name": "Yakawlang",
+            "areas": [
+              "Band-e-Amir",
+              "Sar-e-Qaum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Badakhshan",
+        "districts": [
+          {
+            "name": "Fayzabad",
+            "areas": [
+              "Shahr-e-Naw",
+              "Yaftal"
+            ]
+          },
+          {
+            "name": "Jurm",
+            "areas": [
+              "Jurm bazar",
+              "Khash"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ghazni",
+        "districts": [
+          {
+            "name": "Qarabagh",
+            "areas": [
+              "Qarabagh center",
+              "Jaghatu road"
+            ]
+          },
+          {
+            "name": "Andar",
+            "areas": [
+              "Miray",
+              "Miri"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paktia",
+        "districts": [
+          {
+            "name": "Gardez",
+            "areas": [
+              "Rabat",
+              "Baladeh"
+            ]
+          },
+          {
+            "name": "Zurmat",
+            "areas": [
+              "Tamir",
+              "Sahak"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paktika",
+        "districts": [
+          {
+            "name": "Sharan",
+            "areas": [
+              "Sharan center",
+              "Yusuf Khel"
+            ]
+          },
+          {
+            "name": "Urgun",
+            "areas": [
+              "Urgun bazar",
+              "Sar Hawza road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khost",
+        "districts": [
+          {
+            "name": "Khost Matun",
+            "areas": [
+              "Manduzai gate",
+              "Sabari road"
+            ]
+          },
+          {
+            "name": "Sabari",
+            "areas": [
+              "Sabari center",
+              "Musa Khel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Logar",
+        "districts": [
+          {
+            "name": "Pul-e Alam",
+            "areas": [
+              "Pul-e Alam center",
+              "Padkhwab"
+            ]
+          },
+          {
+            "name": "Mohammad Agha",
+            "areas": [
+              "Zarghun Shahr",
+              "Kolangar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wardak",
+        "districts": [
+          {
+            "name": "Maidan Shahr",
+            "areas": [
+              "Maidan",
+              "Kot-e-Ashro"
+            ]
+          },
+          {
+            "name": "Nirkh",
+            "areas": [
+              "Nirkh center",
+              "Jalrez road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Parwan",
+        "districts": [
+          {
+            "name": "Charikar",
+            "areas": [
+              "Charikar center",
+              "Tap-e-Sayedan"
+            ]
+          },
+          {
+            "name": "Bagram",
+            "areas": [
+              "Bagram",
+              "Qalandar Khail"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kapisa",
+        "districts": [
+          {
+            "name": "Mahmud Raqi",
+            "areas": [
+              "Mahmud Raqi center",
+              "Kohistan"
+            ]
+          },
+          {
+            "name": "Nijrab",
+            "areas": [
+              "Nijrab center",
+              "Pachaghan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Laghman",
+        "districts": [
+          {
+            "name": "Mihtarlam",
+            "areas": [
+              "Mihtarlam center",
+              "Qarghayi road"
+            ]
+          },
+          {
+            "name": "Alingar",
+            "areas": [
+              "Alingar center",
+              "Shahi Khel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kunar",
+        "districts": [
+          {
+            "name": "Asadabad",
+            "areas": [
+              "Asadabad center",
+              "Asmar road"
+            ]
+          },
+          {
+            "name": "Nurgal",
+            "areas": [
+              "Nurgal center",
+              "Khas Kunar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nuristan",
+        "districts": [
+          {
+            "name": "Parun",
+            "areas": [
+              "Parun center",
+              "Pashki"
+            ]
+          },
+          {
+            "name": "Waygal",
+            "areas": [
+              "Waygal center",
+              "Want"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Panjshir",
+        "districts": [
+          {
+            "name": "Bazarak",
+            "areas": [
+              "Bazarak center",
+              "Abdara"
+            ]
+          },
+          {
+            "name": "Rukha",
+            "areas": [
+              "Rukha center",
+              "Anaba road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Baghlan",
+        "districts": [
+          {
+            "name": "Pul-e Khumri",
+            "areas": [
+              "Pul-e Khumri center",
+              "Baghlan-e Jadid road"
+            ]
+          },
+          {
+            "name": "Doshi",
+            "areas": [
+              "Doshi center",
+              "Khinjan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samangan",
+        "districts": [
+          {
+            "name": "Aybak",
+            "areas": [
+              "Aybak center",
+              "Hazrat Sultan"
+            ]
+          },
+          {
+            "name": "Dara-i-Sufi Payin",
+            "areas": [
+              "Dara-i-Suf",
+              "Payin bazar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jawzjan",
+        "districts": [
+          {
+            "name": "Sheberghan",
+            "areas": [
+              "Sheberghan center",
+              "Khwaja Du Koh"
+            ]
+          },
+          {
+            "name": "Aqcha",
+            "areas": [
+              "Aqcha center",
+              "Mingajik"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Faryab",
+        "districts": [
+          {
+            "name": "Maymana",
+            "areas": [
+              "Maymana center",
+              "Pashtun Kot"
+            ]
+          },
+          {
+            "name": "Almar",
+            "areas": [
+              "Almar center",
+              "Qaysar road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sar-e Pol",
+        "districts": [
+          {
+            "name": "Sar-e Pol",
+            "areas": [
+              "Sar-e Pol center",
+              "Sangcharak road"
+            ]
+          },
+          {
+            "name": "Gosfandi",
+            "areas": [
+              "Gosfandi center",
+              "Sayyad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Takhar",
+        "districts": [
+          {
+            "name": "Taloqan",
+            "areas": [
+              "Taloqan center",
+              "Bangi"
+            ]
+          },
+          {
+            "name": "Rustaq",
+            "areas": [
+              "Rustaq center",
+              "Chah Ab"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Badghis",
+        "districts": [
+          {
+            "name": "Qala-e Naw",
+            "areas": [
+              "Qala-e Naw center",
+              "Ab Kamari"
+            ]
+          },
+          {
+            "name": "Muqur",
+            "areas": [
+              "Muqur center",
+              "Jawand road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ghor",
+        "districts": [
+          {
+            "name": "Chaghcharan",
+            "areas": [
+              "Firozkoh center",
+              "Du Layna"
+            ]
+          },
+          {
+            "name": "Lal wa Sarjangal",
+            "areas": [
+              "Lal center",
+              "Sarjangal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Farah",
+        "districts": [
+          {
+            "name": "Farah",
+            "areas": [
+              "Farah city",
+              "Bala Buluk road"
+            ]
+          },
+          {
+            "name": "Bakwa",
+            "areas": [
+              "Bakwa center",
+              "Gulistan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nimroz",
+        "districts": [
+          {
+            "name": "Zaranj",
+            "areas": [
+              "Zaranj center",
+              "Kang road"
+            ]
+          },
+          {
+            "name": "Chakhansur",
+            "areas": [
+              "Chakhansur center",
+              "Delaram road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uruzgan",
+        "districts": [
+          {
+            "name": "Tarinkot",
+            "areas": [
+              "Tarinkot center",
+              "Deh Rawud road"
+            ]
+          },
+          {
+            "name": "Chora",
+            "areas": [
+              "Chora center",
+              "Khas Uruzgan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zabul",
+        "districts": [
+          {
+            "name": "Qalat",
+            "areas": [
+              "Qalat center",
+              "Shah Joy road"
+            ]
+          },
+          {
+            "name": "Shah Joy",
+            "areas": [
+              "Shah Joy center",
+              "Arghandab"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daykundi",
+        "districts": [
+          {
+            "name": "Nili",
+            "areas": [
+              "Nili center",
+              "Kiti"
+            ]
+          },
+          {
+            "name": "Khadir",
+            "areas": [
+              "Khadir center",
+              "Ashtarlay"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Islamic emirate under Supreme Leader Hibatullah Akhundzada, with a caretaker Council of Ministers chaired by the prime minister and no elected legislature.",
+  "executive": "Verified 2 December 2026 from the Cabinet of Afghanistan record: Supreme Leader Hibatullah Akhundzada; Prime Minister Mohammad Hasan Akhund (returned July 2023); Deputy Prime Minister for Economic Affairs Abdul Ghani Baradar; Deputy Prime Minister for Administrative Affairs Abdul Salam Hanafi.",
+  "repoDescription": "Islamic Emirate desk for Afghanistan: e-Tazkira, Kankor at Higher Education, Public Health under Noor Jalal, and the Hajj ministry in Kabul. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Afghanistan",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-public-health",
+      "name": "Ministry of Public Health",
+      "description": "The Ministry of Public Health in Kabul runs provincial hospitals and the national polio rounds. Mawlawi Noor Jalal has held the portfolio since 28 May 2024.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "National polio vaccination round",
+          "description": "House-to-house polio drops coordinated by the Ministry of Public Health with provincial health directors."
+        },
+        {
+          "name": "Provincial hospital referral",
+          "description": "A written referral from a district clinic into a provincial hospital named by the public health directorate."
+        },
+        {
+          "name": "Midwife posting confirmation",
+          "description": "Confirmation that a community midwife is assigned to a specific district clinic under the ministry."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the National polio vaccination round file, so Ministry of Public Health sends the applicant back.",
+        "Provincial hospital referral slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Midwife posting confirmation was issued without the stamp Ministry of Public Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Public Health will not open a National polio vaccination round file from a phone photo alone.",
+        "Keep the stamped receipt for Provincial hospital referral with the e-Tazkira until Ministry of Public Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National polio vaccination round",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for National polio vaccination round",
+              "body": "The Ministry of Public Health in Kabul runs provincial hospitals and the national polio rounds. Mawlawi Noor Jalal has held the portfolio since 28 May 2024. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the National polio vaccination round form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the National polio vaccination round receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "The Ministry of Education runs government primary and secondary schools. Sheikh Habibullah Agha has been minister since September 2022. Girls' secondary classes remain closed under emirate orders, and the desk still handles boys' schools and religious schools.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Government school enrolment slip",
+          "description": "The paper slip a school principal issues when a boy is entered on the ministry's school roll."
+        },
+        {
+          "name": "Madrasa transfer letter",
+          "description": "A letter moving a student between two registered madrasas under the education directorate."
+        },
+        {
+          "name": "Teacher attendance register copy",
+          "description": "A stamped copy of a government teacher's attendance register for salary questions."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Government school enrolment slip file, so Ministry of Education sends the applicant back.",
+        "Madrasa transfer letter slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher attendance register copy was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Education will not open a Government school enrolment slip file from a phone photo alone.",
+        "Keep the stamped receipt for Madrasa transfer letter with the e-Tazkira until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Government school enrolment slip",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Government school enrolment slip",
+              "body": "The Ministry of Education runs government primary and secondary schools. Sheikh Habibullah Agha has been minister since September 2022. Girls' secondary classes remain closed under emirate orders, and the desk still handles boys' schools and religious schools. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Government school enrolment slip form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Government school enrolment slip receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-higher-education",
+      "name": "Ministry of Higher Education",
+      "description": "The Ministry of Higher Education sets the Kankor university entrance exam and licenses public universities. Neda Mohammad has held the post since October 2022.",
+      "icon": "University",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Kankor examination card",
+          "description": "The admission card for the national Kankor exam issued by the Ministry of Higher Education."
+        },
+        {
+          "name": "Public university enrolment letter",
+          "description": "The letter a public university issues after Kankor placement, countersigned for the ministry file."
+        },
+        {
+          "name": "Diploma attestation",
+          "description": "Attestation of a public university diploma for use inside Afghanistan."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Kankor examination card file, so Ministry of Higher Education sends the applicant back.",
+        "Public university enrolment letter slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Diploma attestation was issued without the stamp Ministry of Higher Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Higher Education will not open a Kankor examination card file from a phone photo alone.",
+        "Keep the stamped receipt for Public university enrolment letter with the e-Tazkira until Ministry of Higher Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kankor examination card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Kankor examination card",
+              "body": "The Ministry of Higher Education sets the Kankor university entrance exam and licenses public universities. Neda Mohammad has held the post since October 2022. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Kankor examination card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Kankor examination card receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-interior-affairs",
+      "name": "Ministry of Interior Affairs",
+      "description": "The Ministry of Interior Affairs, led by Sirajuddin Haqqani since September 2021, handles provincial policing, the electronic tazkira identity card, and district administration files.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "e-Tazkira enrolment",
+          "description": "Enrolment for the electronic national identity card through the statistics authority with Interior confirmation."
+        },
+        {
+          "name": "District administration certificate",
+          "description": "A certificate from the woleswali confirming residence, sent up through the provincial governor."
+        },
+        {
+          "name": "Vehicle movement permit",
+          "description": "A permit for a truck moving goods between provinces, stamped by the interior directorate."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the e-Tazkira enrolment file, so Ministry of Interior Affairs sends the applicant back.",
+        "District administration certificate slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vehicle movement permit was issued without the stamp Ministry of Interior Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Interior Affairs will not open a e-Tazkira enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for District administration certificate with the e-Tazkira until Ministry of Interior Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File e-Tazkira enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for e-Tazkira enrolment",
+              "body": "The Ministry of Interior Affairs, led by Sirajuddin Haqqani since September 2021, handles provincial policing, the electronic tazkira identity card, and district administration files. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the e-Tazkira enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the e-Tazkira enrolment receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "The Ministry of Finance collects customs and inland revenue. Mullah Nasir Akhund has been finance minister since 30 May 2023, after Gul Agha Ishakzai moved on.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Afghanistan Customs declaration",
+          "description": "The goods declaration filed at a customs house under the Ministry of Finance."
+        },
+        {
+          "name": "Inland revenue assessment",
+          "description": "An assessment notice for a business tax file held by the revenue directorate."
+        },
+        {
+          "name": "Da Afghanistan Bank licence query",
+          "description": "A query on a financial licence that the finance ministry refers to Da Afghanistan Bank."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Afghanistan Customs declaration file, so Ministry of Finance sends the applicant back.",
+        "Inland revenue assessment slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Da Afghanistan Bank licence query was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Finance will not open a Afghanistan Customs declaration file from a phone photo alone.",
+        "Keep the stamped receipt for Inland revenue assessment with the e-Tazkira until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Afghanistan Customs declaration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Afghanistan Customs declaration",
+              "body": "The Ministry of Finance collects customs and inland revenue. Mullah Nasir Akhund has been finance minister since 30 May 2023, after Gul Agha Ishakzai moved on. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Afghanistan Customs declaration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Afghanistan Customs declaration receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "The Ministry of Foreign Affairs in Kabul, led by Amir Khan Muttaqi since September 2021, handles passports, consular papers, and the emirate's external correspondence.",
+      "icon": "Globe",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Machine-readable passport file",
+          "description": "A passport application accepted at the passport directorate under Foreign Affairs."
+        },
+        {
+          "name": "Consular attestation",
+          "description": "Attestation of an Afghan civil document for use abroad, stamped by the ministry."
+        },
+        {
+          "name": "Foreign mission note",
+          "description": "A note verbale request routed through the ministry's diplomatic directorate."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Machine-readable passport file file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Consular attestation slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Foreign mission note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Foreign Affairs will not open a Machine-readable passport file file from a phone photo alone.",
+        "Keep the stamped receipt for Consular attestation with the e-Tazkira until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Machine-readable passport file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Machine-readable passport file",
+              "body": "The Ministry of Foreign Affairs in Kabul, led by Amir Khan Muttaqi since September 2021, handles passports, consular papers, and the emirate's external correspondence. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Machine-readable passport file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Machine-readable passport file receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "The Ministry of Justice, under Abdul Hakim Haqqani since September 2021, reviews decrees, court documents, and the emirate's official gazette filings.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Official gazette extract",
+          "description": "A certified extract of a decree published in the emirate's official gazette."
+        },
+        {
+          "name": "Court document legalisation",
+          "description": "Legalisation of a court paper so another ministry will accept it."
+        },
+        {
+          "name": "Law query receipt",
+          "description": "A receipt showing a written question was lodged with the legislative directorate."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Official gazette extract file, so Ministry of Justice sends the applicant back.",
+        "Court document legalisation slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Law query receipt was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Justice will not open a Official gazette extract file from a phone photo alone.",
+        "Keep the stamped receipt for Court document legalisation with the e-Tazkira until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Official gazette extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Official gazette extract",
+              "body": "The Ministry of Justice, under Abdul Hakim Haqqani since September 2021, reviews decrees, court documents, and the emirate's official gazette filings. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Official gazette extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Official gazette extract receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "The Ministry of Defence, led by Mullah Mohammad Yaqoob since September 2021, is the armed forces desk. Civilian requests are limited to veteran and clearance papers the ministry actually issues.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service clearance",
+          "description": "A clearance letter stating whether a man is wanted for service by the defence ministry."
+        },
+        {
+          "name": "Martyr family referral",
+          "description": "A referral from Defence to the Martyrs ministry for a family claiming a fallen soldier."
+        },
+        {
+          "name": "Garrison access permit",
+          "description": "A permit to enter a named garrison for a civilian contractor already on the ministry list."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Military service clearance file, so Ministry of Defence sends the applicant back.",
+        "Martyr family referral slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Garrison access permit was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Defence will not open a Military service clearance file from a phone photo alone.",
+        "Keep the stamped receipt for Martyr family referral with the e-Tazkira until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service clearance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service clearance",
+              "body": "The Ministry of Defence, led by Mullah Mohammad Yaqoob since September 2021, is the armed forces desk. Civilian requests are limited to veteran and clearance papers the ministry actually issues. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Military service clearance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service clearance receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-commerce-and-industry",
+      "name": "Ministry of Commerce and Industry",
+      "description": "The Ministry of Commerce and Industry, led by Nooruddin Azizi since September 2021, licenses traders and records industrial premises.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Trade licence",
+          "description": "A business licence issued by the commerce directorate for a named market or workshop."
+        },
+        {
+          "name": "Import recommendation",
+          "description": "A recommendation the ministry issues before customs will clear a restricted commercial shipment."
+        },
+        {
+          "name": "Chamber of commerce membership note",
+          "description": "A note confirming a trader is on the chamber roll the ministry recognises."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Trade licence file, so Ministry of Commerce and Industry sends the applicant back.",
+        "Import recommendation slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Chamber of commerce membership note was issued without the stamp Ministry of Commerce and Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Commerce and Industry will not open a Trade licence file from a phone photo alone.",
+        "Keep the stamped receipt for Import recommendation with the e-Tazkira until Ministry of Commerce and Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Trade licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Trade licence",
+              "body": "The Ministry of Commerce and Industry, led by Nooruddin Azizi since September 2021, licenses traders and records industrial premises. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Trade licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Trade licence receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mines-and-petroleum",
+      "name": "Ministry of Mines and Petroleum",
+      "description": "The Ministry of Mines and Petroleum has been led by Gul Agha Ishakzai since 7 July 2024. It contracts mines and petroleum sites and records artisanal claims.",
+      "icon": "Mountain",
+      "accent": "#57534E",
+      "services": [
+        {
+          "name": "Artisanal mining permission",
+          "description": "Permission for a small mine site recorded by the provincial mines directorate."
+        },
+        {
+          "name": "Petroleum site access card",
+          "description": "A card allowing a named worker onto a ministry petroleum site."
+        },
+        {
+          "name": "Mineral export recommendation",
+          "description": "A recommendation that must accompany a mineral shipment to the customs house."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Artisanal mining permission file, so Ministry of Mines and Petroleum sends the applicant back.",
+        "Petroleum site access card slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Mineral export recommendation was issued without the stamp Ministry of Mines and Petroleum requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Mines and Petroleum will not open a Artisanal mining permission file from a phone photo alone.",
+        "Keep the stamped receipt for Petroleum site access card with the e-Tazkira until Ministry of Mines and Petroleum marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Artisanal mining permission",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Artisanal mining permission",
+              "body": "The Ministry of Mines and Petroleum has been led by Gul Agha Ishakzai since 7 July 2024. It contracts mines and petroleum sites and records artisanal claims. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Artisanal mining permission form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Artisanal mining permission receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy",
+      "name": "Ministry of Economy",
+      "description": "The Ministry of Economy, led by Din Mohammad Hanif since September 2021, reviews development project papers and NGO memoranda the emirate still requires.",
+      "icon": "Landmark",
+      "accent": "#1E40AF",
+      "services": [
+        {
+          "name": "NGO memorandum receipt",
+          "description": "A receipt that an organisation's memorandum was lodged with the economy ministry."
+        },
+        {
+          "name": "Development project endorsement",
+          "description": "An endorsement letter for a project the provincial economy directorate has seen."
+        },
+        {
+          "name": "Price bulletin request",
+          "description": "A request for the ministry's published price bulletin for a named staple."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the NGO memorandum receipt file, so Ministry of Economy sends the applicant back.",
+        "Development project endorsement slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Price bulletin request was issued without the stamp Ministry of Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Economy will not open a NGO memorandum receipt file from a phone photo alone.",
+        "Keep the stamped receipt for Development project endorsement with the e-Tazkira until Ministry of Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NGO memorandum receipt",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NGO memorandum receipt",
+              "body": "The Ministry of Economy, led by Din Mohammad Hanif since September 2021, reviews development project papers and NGO memoranda the emirate still requires. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the NGO memorandum receipt form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NGO memorandum receipt receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-works",
+      "name": "Ministry of Public Works",
+      "description": "The Ministry of Public Works, led by Mohammed Isa Akhund since January 2023, contracts roads and public buildings outside the urban housing portfolio.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Road damage report",
+          "description": "A report of a break in a national road, logged with the provincial public works directorate."
+        },
+        {
+          "name": "Public building inspection",
+          "description": "An inspection slot for a government building the ministry still maintains."
+        },
+        {
+          "name": "Contractor prequalification file",
+          "description": "A file a builder submits before bidding on a ministry road contract."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Road damage report file, so Ministry of Public Works sends the applicant back.",
+        "Public building inspection slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Contractor prequalification file was issued without the stamp Ministry of Public Works requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Public Works will not open a Road damage report file from a phone photo alone.",
+        "Keep the stamped receipt for Public building inspection with the e-Tazkira until Ministry of Public Works marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road damage report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Road damage report",
+              "body": "The Ministry of Public Works, led by Mohammed Isa Akhund since January 2023, contracts roads and public buildings outside the urban housing portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Road damage report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Road damage report receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-urban-development-and-housing",
+      "name": "Ministry of Urban Development and Housing",
+      "description": "Urban Development and Housing has been led by Najibullah Haqqani since the 29 June 2025 reshuffle. It handles town plans and public housing plots in cities.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Town plan extract",
+          "description": "An extract of the approved town plan for a named municipal parcel."
+        },
+        {
+          "name": "Public housing plot file",
+          "description": "A file for a state housing plot allocated by the urban development directorate."
+        },
+        {
+          "name": "Building permit in a municipality",
+          "description": "A permit to build inside a municipal boundary the ministry has planned."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Town plan extract file, so Ministry of Urban Development and Housing sends the applicant back.",
+        "Public housing plot file slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Building permit in a municipality was issued without the stamp Ministry of Urban Development and Housing requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Urban Development and Housing will not open a Town plan extract file from a phone photo alone.",
+        "Keep the stamped receipt for Public housing plot file with the e-Tazkira until Ministry of Urban Development and Housing marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Town plan extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Town plan extract",
+              "body": "Urban Development and Housing has been led by Najibullah Haqqani since the 29 June 2025 reshuffle. It handles town plans and public housing plots in cities. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Town plan extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Town plan extract receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-rural-rehabilitation-and-development",
+      "name": "Ministry of Rural Rehabilitation and Development",
+      "description": "Rural Rehabilitation has been led by Abdul Latif Mansoor since 8 January 2026, when he swapped with the water and energy minister. It funds rural roads, wells, and village schemes.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Village well scheme request",
+          "description": "A request from a village council for a well under the rural rehabilitation programme."
+        },
+        {
+          "name": "Rural road gravel file",
+          "description": "A file asking the provincial directorate to gravel a named village road."
+        },
+        {
+          "name": "National solidarity project closeout",
+          "description": "Closeout papers for a finished community project the ministry funded."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Village well scheme request file, so Ministry of Rural Rehabilitation and Development sends the applicant back.",
+        "Rural road gravel file slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for National solidarity project closeout was issued without the stamp Ministry of Rural Rehabilitation and Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Rural Rehabilitation and Development will not open a Village well scheme request file from a phone photo alone.",
+        "Keep the stamped receipt for Rural road gravel file with the e-Tazkira until Ministry of Rural Rehabilitation and Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Village well scheme request",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Village well scheme request",
+              "body": "Rural Rehabilitation has been led by Abdul Latif Mansoor since 8 January 2026, when he swapped with the water and energy minister. It funds rural roads, wells, and village schemes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Village well scheme request form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Village well scheme request receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communications-and-information-technology",
+      "name": "Ministry of Communications and Information Technology",
+      "description": "Communications has been led by Abdul Ahad Fazli since 4 May 2026. It licenses telecom operators and the postal and spectrum desks.",
+      "icon": "Radio",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "SIM registration check",
+          "description": "A check that a SIM card is registered to the same e-Tazkira the ministry's rules require."
+        },
+        {
+          "name": "Telecom tower clearance",
+          "description": "Clearance for a tower site filed with the communications directorate."
+        },
+        {
+          "name": "Postal complaint docket",
+          "description": "A docket for a lost postal item handled by the ministry's postal side."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the SIM registration check file, so Ministry of Communications and Information Technology sends the applicant back.",
+        "Telecom tower clearance slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Postal complaint docket was issued without the stamp Ministry of Communications and Information Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Communications and Information Technology will not open a SIM registration check file from a phone photo alone.",
+        "Keep the stamped receipt for Telecom tower clearance with the e-Tazkira until Ministry of Communications and Information Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM registration check",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SIM registration check",
+              "body": "Communications has been led by Abdul Ahad Fazli since 4 May 2026. It licenses telecom operators and the postal and spectrum desks. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the SIM registration check form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SIM registration check receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-irrigation-and-livestock",
+      "name": "Ministry of Agriculture, Irrigation and Livestock",
+      "description": "Agriculture, Irrigation and Livestock has been led by Attaullah Omari since August 2022. It covers seed, veterinary papers, and irrigation canals.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Seed distribution receipt",
+          "description": "A receipt from a provincial agriculture directorate for certified seed."
+        },
+        {
+          "name": "Veterinary movement permit",
+          "description": "A permit to move livestock between districts, stamped by the veterinary desk."
+        },
+        {
+          "name": "Irrigation canal turn request",
+          "description": "A request for a water turn on a canal the ministry's irrigation directorate lists."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Seed distribution receipt file, so Ministry of Agriculture, Irrigation and Livestock sends the applicant back.",
+        "Veterinary movement permit slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Irrigation canal turn request was issued without the stamp Ministry of Agriculture, Irrigation and Livestock requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Agriculture, Irrigation and Livestock will not open a Seed distribution receipt file from a phone photo alone.",
+        "Keep the stamped receipt for Veterinary movement permit with the e-Tazkira until Ministry of Agriculture, Irrigation and Livestock marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Seed distribution receipt",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Seed distribution receipt",
+              "body": "Agriculture, Irrigation and Livestock has been led by Attaullah Omari since August 2022. It covers seed, veterinary papers, and irrigation canals. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Seed distribution receipt form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Seed distribution receipt receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-and-energy",
+      "name": "Ministry of Water and Energy",
+      "description": "Water and Energy has been led by Mohammad Younus Akhundzada since 8 January 2026. Da Afghanistan Breshna Sherkat bills sit under this portfolio.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "DABS electricity account",
+          "description": "An electricity account with Da Afghanistan Breshna Sherkat, the state power company under this ministry."
+        },
+        {
+          "name": "New connection survey",
+          "description": "A survey request before Breshna will quote a new household connection."
+        },
+        {
+          "name": "Canal water share certificate",
+          "description": "A certificate of a water share on a scheme the energy and water ministry records."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the DABS electricity account file, so Ministry of Water and Energy sends the applicant back.",
+        "New connection survey slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Canal water share certificate was issued without the stamp Ministry of Water and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Water and Energy will not open a DABS electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for New connection survey with the e-Tazkira until Ministry of Water and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DABS electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for DABS electricity account",
+              "body": "Water and Energy has been led by Mohammad Younus Akhundzada since 8 January 2026. Da Afghanistan Breshna Sherkat bills sit under this portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the DABS electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the DABS electricity account receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-information-and-culture",
+      "name": "Ministry of Information and Culture",
+      "description": "Information and Culture has been led by Shir Ahmad Haqqani since 1 September 2025. It licenses media outlets and cultural sites.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Media outlet licence",
+          "description": "A licence for a radio or print outlet issued by the information directorate."
+        },
+        {
+          "name": "Historic site visit permit",
+          "description": "A permit to visit a listed historic site under the culture directorate."
+        },
+        {
+          "name": "Publication clearance",
+          "description": "Clearance for a book or pamphlet the ministry's review desk has stamped."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Media outlet licence file, so Ministry of Information and Culture sends the applicant back.",
+        "Historic site visit permit slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Publication clearance was issued without the stamp Ministry of Information and Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Information and Culture will not open a Media outlet licence file from a phone photo alone.",
+        "Keep the stamped receipt for Historic site visit permit with the e-Tazkira until Ministry of Information and Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Media outlet licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Media outlet licence",
+              "body": "Information and Culture has been led by Shir Ahmad Haqqani since 1 September 2025. It licenses media outlets and cultural sites. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Media outlet licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Media outlet licence receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-borders-and-tribal-affairs",
+      "name": "Ministry of Borders and Tribal Affairs",
+      "description": "Borders and Tribal Affairs, led by Noorullah Noori since September 2021, handles tribal jirga papers and border-community files.",
+      "icon": "Users",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Tribal jirga record",
+          "description": "A written record of a jirga the ministry's tribal directorate has accepted."
+        },
+        {
+          "name": "Border community pass",
+          "description": "A pass for residents of a border district the ministry lists."
+        },
+        {
+          "name": "Cross-border kinship note",
+          "description": "A note the ministry issues for a family split by a border post."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Tribal jirga record file, so Ministry of Borders and Tribal Affairs sends the applicant back.",
+        "Border community pass slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cross-border kinship note was issued without the stamp Ministry of Borders and Tribal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Borders and Tribal Affairs will not open a Tribal jirga record file from a phone photo alone.",
+        "Keep the stamped receipt for Border community pass with the e-Tazkira until Ministry of Borders and Tribal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tribal jirga record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tribal jirga record",
+              "body": "Borders and Tribal Affairs, led by Noorullah Noori since September 2021, handles tribal jirga papers and border-community files. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Tribal jirga record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tribal jirga record receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-refugee-and-repatriation",
+      "name": "Ministry of Refugee and Repatriation",
+      "description": "Refugee and Repatriation has been led by Abdul Kabir since 10 January 2025, after the killing of Khalil Haqqani. It registers returnees.",
+      "icon": "HandHeart",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Returnee registration card",
+          "description": "A card issued when a returnee is entered on the ministry's repatriation roll."
+        },
+        {
+          "name": "Encashment centre receipt",
+          "description": "The receipt from a returnee encashment centre the ministry supervises."
+        },
+        {
+          "name": "Internal displacement certificate",
+          "description": "A certificate that a family is recorded as displaced by the provincial refugee directorate."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Returnee registration card file, so Ministry of Refugee and Repatriation sends the applicant back.",
+        "Encashment centre receipt slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Internal displacement certificate was issued without the stamp Ministry of Refugee and Repatriation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Refugee and Repatriation will not open a Returnee registration card file from a phone photo alone.",
+        "Keep the stamped receipt for Encashment centre receipt with the e-Tazkira until Ministry of Refugee and Repatriation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Returnee registration card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Returnee registration card",
+              "body": "Refugee and Repatriation has been led by Abdul Kabir since 10 January 2025, after the killing of Khalil Haqqani. It registers returnees. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Returnee registration card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Returnee registration card receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-social-affairs",
+      "name": "Ministry of Labour and Social Affairs",
+      "description": "Labour and Social Affairs has been led by Abdul Manan Omari since January 2023. It records labour disputes and disability assistance that is not under the martyrs desk.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Labour dispute docket",
+          "description": "A docket opening a dispute between a worker and an employer at the labour directorate."
+        },
+        {
+          "name": "Work permit for a foreign employee",
+          "description": "A permit the ministry issues before a foreign employee may work."
+        },
+        {
+          "name": "Social assistance assessment",
+          "description": "An assessment visit for a household seeking the ministry's cash assistance."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Labour dispute docket file, so Ministry of Labour and Social Affairs sends the applicant back.",
+        "Work permit for a foreign employee slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Social assistance assessment was issued without the stamp Ministry of Labour and Social Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Labour and Social Affairs will not open a Labour dispute docket file from a phone photo alone.",
+        "Keep the stamped receipt for Work permit for a foreign employee with the e-Tazkira until Ministry of Labour and Social Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Labour dispute docket",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Labour dispute docket",
+              "body": "Labour and Social Affairs has been led by Abdul Manan Omari since January 2023. It records labour disputes and disability assistance that is not under the martyrs desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Labour dispute docket form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Labour dispute docket receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-martyrs-and-disabled-affairs",
+      "name": "Ministry of Martyrs and Disabled Affairs",
+      "description": "The Ministry of Martyrs and Disabled Affairs, led by Abdul Majeed Akhund since October 2021, pays stipends to families of the dead and to disabled people on its roll.",
+      "icon": "HandHeart",
+      "accent": "#881337",
+      "services": [
+        {
+          "name": "Martyr family stipend file",
+          "description": "A file opening or correcting a stipend for the family of a person the ministry has listed as a martyr."
+        },
+        {
+          "name": "Disability stipend assessment",
+          "description": "A medical assessment the ministry requires before a disability stipend starts."
+        },
+        {
+          "name": "Heir declaration",
+          "description": "A declaration of heirs the ministry asks for when a stipend holder dies."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Martyr family stipend file file, so Ministry of Martyrs and Disabled Affairs sends the applicant back.",
+        "Disability stipend assessment slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Heir declaration was issued without the stamp Ministry of Martyrs and Disabled Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Martyrs and Disabled Affairs will not open a Martyr family stipend file file from a phone photo alone.",
+        "Keep the stamped receipt for Disability stipend assessment with the e-Tazkira until Ministry of Martyrs and Disabled Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Martyr family stipend file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Martyr family stipend file",
+              "body": "The Ministry of Martyrs and Disabled Affairs, led by Abdul Majeed Akhund since October 2021, pays stipends to families of the dead and to disabled people on its roll. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Martyr family stipend file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Martyr family stipend file receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-civil-aviation",
+      "name": "Ministry of Transport and Civil Aviation",
+      "description": "Transport and Civil Aviation has been led by Mohammad Fazl since 16 February 2026. It covers civil aviation, bus routes, and the state transport papers.",
+      "icon": "Plane",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Ariana ticket tax stamp query",
+          "description": "A query on the tax stamp attached to an Ariana Afghan Airlines ticket the ministry regulates."
+        },
+        {
+          "name": "Intercity bus route permit",
+          "description": "A permit for a bus company to run a named intercity route."
+        },
+        {
+          "name": "Aerodrome pass",
+          "description": "A pass to enter the airside of a civil aerodrome the ministry controls."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Ariana ticket tax stamp query file, so Ministry of Transport and Civil Aviation sends the applicant back.",
+        "Intercity bus route permit slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Aerodrome pass was issued without the stamp Ministry of Transport and Civil Aviation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Transport and Civil Aviation will not open a Ariana ticket tax stamp query file from a phone photo alone.",
+        "Keep the stamped receipt for Intercity bus route permit with the e-Tazkira until Ministry of Transport and Civil Aviation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ariana ticket tax stamp query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Ariana ticket tax stamp query",
+              "body": "Transport and Civil Aviation has been led by Mohammad Fazl since 16 February 2026. It covers civil aviation, bus routes, and the state transport papers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Ariana ticket tax stamp query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Ariana ticket tax stamp query receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-hajj-and-religious-affairs",
+      "name": "Ministry of Hajj and Religious Affairs",
+      "description": "Hajj and Religious Affairs, led by Noor Mohammad Saqib since September 2021, runs the Hajj ballot, mosque endowments, and religious education papers.",
+      "icon": "Landmark",
+      "accent": "#14532D",
+      "services": [
+        {
+          "name": "Hajj ballot registration",
+          "description": "Registration for the Hajj draw the ministry publishes each season."
+        },
+        {
+          "name": "Mosque endowment certificate",
+          "description": "A certificate for a waqf attached to a named mosque."
+        },
+        {
+          "name": "Imam appointment letter",
+          "description": "A letter appointing an imam to a mosque on the ministry's list."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Hajj ballot registration file, so Ministry of Hajj and Religious Affairs sends the applicant back.",
+        "Mosque endowment certificate slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Imam appointment letter was issued without the stamp Ministry of Hajj and Religious Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry of Hajj and Religious Affairs will not open a Hajj ballot registration file from a phone photo alone.",
+        "Keep the stamped receipt for Mosque endowment certificate with the e-Tazkira until Ministry of Hajj and Religious Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hajj ballot registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hajj ballot registration",
+              "body": "Hajj and Religious Affairs, led by Noor Mohammad Saqib since September 2021, runs the Hajj ballot, mosque endowments, and religious education papers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Hajj ballot registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hajj ballot registration receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-for-the-propagation-of-virtue-and-the-prevention-of-vice",
+      "name": "Ministry for the Propagation of Virtue and the Prevention of Vice",
+      "description": "This ministry, led by Sheikh Mohammad Khalid since September 2021, is the emirate's morality enforcement desk. It is a real cabinet post, separate from Interior.",
+      "icon": "Scale",
+      "accent": "#3F3F46",
+      "services": [
+        {
+          "name": "Vice directorate summons",
+          "description": "A written summons from a provincial virtue and vice directorate."
+        },
+        {
+          "name": "Complaint against a patrol",
+          "description": "A complaint a resident files when a virtue patrol detains someone outside the written rules."
+        },
+        {
+          "name": "Business dress-code inspection note",
+          "description": "The note a shopkeeper receives after a virtue inspection of the premises."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Vice directorate summons file, so Ministry for the Propagation of Virtue and the Prevention of Vice sends the applicant back.",
+        "Complaint against a patrol slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Business dress-code inspection note was issued without the stamp Ministry for the Propagation of Virtue and the Prevention of Vice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. Ministry for the Propagation of Virtue and the Prevention of Vice will not open a Vice directorate summons file from a phone photo alone.",
+        "Keep the stamped receipt for Complaint against a patrol with the e-Tazkira until Ministry for the Propagation of Virtue and the Prevention of Vice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vice directorate summons",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Vice directorate summons",
+              "body": "This ministry, led by Sheikh Mohammad Khalid since September 2021, is the emirate's morality enforcement desk. It is a real cabinet post, separate from Interior. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Vice directorate summons form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Vice directorate summons receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "national-disaster-management-authority",
+      "name": "National Disaster Management Authority",
+      "description": "The National Disaster Management Authority has been led by Nooruddin Turabi since 7 July 2024, after it was raised to ministry rank in November 2021. It coordinates flood, quake, and drought relief.",
+      "icon": "Shield",
+      "accent": "#B91C1C",
+      "services": [
+        {
+          "name": "Disaster victim household list",
+          "description": "A household list a district submits after a flood or quake for the authority's relief roll."
+        },
+        {
+          "name": "Relief warehouse release",
+          "description": "A release order for tents or food from a provincial relief warehouse."
+        },
+        {
+          "name": "Damage assessment certificate",
+          "description": "A certificate of damage the authority issues before another ministry will pay compensation."
+        }
+      ],
+      "commonIssues": [
+        "The e-Tazkira spelling does not match the Disaster victim household list file, so National Disaster Management Authority sends the applicant back.",
+        "Relief warehouse release slots in Kabul fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Damage assessment certificate was issued without the stamp National Disaster Management Authority requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original e-Tazkira. National Disaster Management Authority will not open a Disaster victim household list file from a phone photo alone.",
+        "Keep the stamped receipt for Relief warehouse release with the e-Tazkira until National Disaster Management Authority marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disaster victim household list",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disaster victim household list",
+              "body": "The National Disaster Management Authority has been led by Nooruddin Turabi since 7 July 2024, after it was raised to ministry rank in November 2021. It coordinates flood, quake, and drought relief. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the e-Tazkira to the form",
+              "body": "The name and number on the e-Tazkira must match the Disaster victim household list form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disaster victim household list receipt before you leave Kabul. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
